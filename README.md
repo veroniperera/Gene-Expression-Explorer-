@@ -1,5 +1,5 @@
 # Gene-Expression-Explorer-
-Interactive D3.js visualization tool for exploring normalized gene expression (FPKM) across 4 genes from a public GEO dataset (GSE90599), featuring dynamic multi-gene and gradient-style charting. 
+Interactive D3.js visualization tool for exploring normalized gene expression (FPKM) across 4 genes from a public GEO dataset (GSE90599), featuring  multi-gene and gradient-style charting. 
 ## Live Demo 
 [View Live] [https://veroniperera.github.io/Gene-Expression-Explorer-/]
 
@@ -11,8 +11,7 @@ Interactive D3.js visualization tool for exploring normalized gene expression (F
 a legend.
 
 ## What I Learned
-- Debugging the Node.js vs. browser environment split (fetch/CORS behavior
-  differs completely between the two)
+- Debugging the Node.js vs. browser environment split 
 - Structuring D3 scales, accessors, and line generators from raw JSON data
 - Handling asynchronous data loading with `async/await` before rendering
 - Git/GitHub workflow: resolving push rejections, merging unrelated histories,
@@ -22,5 +21,5 @@ a legend.
 - Expand the `geneNames` lookup to cover more genes in the dataset
 - Add tooltips showing exact FPKM values on hover
 - Let users search genes by name instead of scrolling a fixed list
-- Add unit toggle (linear vs. log scale) for expression values
+- Add a unit toggle (linear vs. log scale) for expression values
    
